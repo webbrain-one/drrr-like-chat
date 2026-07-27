@@ -67,6 +67,9 @@ if ( !isset($_GET['fast']) )
 	}
 }
 
+session_name(DURA_SESSION_NAME);
+session_start();
+
 $roomModel = $roomHandler->load($id);
 
 $userId = $_SESSION['user']->getId();
